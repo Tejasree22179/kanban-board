@@ -1,0 +1,86 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #007b8f;
+  color: #fff;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.board {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px; /* reduced gap between columns */
+  flex-wrap: wrap;
+}
+
+.column {
+  color: #000;
+  border-radius: 8px;
+  padding: 10px;
+  width: 23%; /* slightly smaller width to reduce space */
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Column headers */
+.column h2 {
+  text-align: center;
+  padding: 5px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #000;
+}
+
+/* Add colors for entire column backgrounds */
+#backlog { background: #f28b9d; }   /* pink column */
+#doing { background: #f8e89c; }     /* yellow column */
+#review { background: #a4f28d; }    /* green column */
+#done { background: #8fdaf2; }      /* blue column */
+
+/* Optional: lighter background for task area inside column */
+.column .task-list {
+  flex-grow: 1;
+  min-height: 100px;
+  padding: 5px;
+  background: rgba(255,255,255,0.9); /* semi-white so text is readable */
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+/* Task cards */
+.task {
+  padding: 10px;
+  margin: 5px 0;
+  background: #fff;
+  border-radius: 5px;
+  cursor: grab;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+input {
+  padding: 5px;
+  width: calc(100% - 10px);
+  margin-bottom: 5px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 5px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}

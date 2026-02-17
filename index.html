@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Kanban Board</h1>
+  <div class="board">
+    <div class="column" id="backlog">
+      <h2>Backlog</h2>
+      <div class="task-list" id="backlog-list"></div>
+      <input type="text" id="backlog-input" placeholder="Add task..." />
+      <button onclick="addTask('backlog')">Add</button>
+    </div>
+
+    <div class="column" id="doing">
+      <h2>Doing</h2>
+      <div class="task-list" id="doing-list"></div>
+      <input type="text" id="doing-input" placeholder="Add task..." />
+      <button onclick="addTask('doing')">Add</button>
+    </div>
+
+    <div class="column" id="review">
+      <h2>Review</h2>
+      <div class="task-list" id="review-list"></div>
+      <input type="text" id="review-input" placeholder="Add task..." />
+      <button onclick="addTask('review')">Add</button>
+    </div>
+
+    <div class="column" id="done">
+      <h2>Done</h2>
+      <div class="task-list" id="done-list"></div>
+      <input type="text" id="done-input" placeholder="Add task..." />
+      <button onclick="addTask('done')">Add</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
